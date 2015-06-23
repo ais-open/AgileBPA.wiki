@@ -1,3 +1,12 @@
+Sent out User Testability Surveys:
+
+Desktop:  https://goo.gl/forms/FCg6juVSWx (Responses - https://goo.gl/85Vu6o)
+
+Mobile:  https://goo.gl/forms/CK2rz8FBaf (Responses - https://goo.gl/FlxJqc)
+
+Here is the company-wide Yammer Post
+![yammerpost](https://cloud.githubusercontent.com/assets/823055/8286445/9e70ef48-18d7-11e5-8d61-434413c32288.PNG)
+
 Here are some of the primary Usability inputs we received from our Round#1 Test surveys.
 
 1. Users did not like the extra modal window that congratulated them on creating an account. They found the options of adding additional info and adding medication to be confusing... "it also gives me something extra to click."-user  Remove modal window
