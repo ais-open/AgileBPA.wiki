@@ -4,8 +4,14 @@ In order to provide a true Human Centric Design there are principles and practic
  a. Understand criteria and parameters around prototype (See RFQ documentation- Attachment D and body of document)  
  b. Brainstorm on prototype ideas, use [trello board](https://trello.com/b/0PNEKo3f/18f-bpa-ideas) to crowdsource and then narrow down to final choice(s)  
  c. Stand up Source Control in Github  
- d. 
+ d. Define Goal of application and high level use Cases for Alpha Release
 2. Alpha  
- a. Planning for Alpha release based on prototype idea and criteria and parameters
+ a. Planning for Alpha release based on Goal and use Cases  
+ b. Implement application scaffolding for User Interface - AngularJs, BootStrap,   
+ c. Implement backend development - API, persistent store, server tech (Node.js/hapi.js)  
+ d. Implement Platform-As-A-Service (PaaS) Cloud Foundry  
+ e. Implement Continuous Integration platform - Travis CI  
+ f. Round #1 of Wireframes  
 3. Beta  
+ a. Implement remaining 
 4. Live
