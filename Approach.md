@@ -13,10 +13,10 @@ In order to provide a true Human Centric Design there are principles and practic
  d. Implement Platform-As-A-Service (PaaS) Cloud Foundry  
  e. Implement Continuous Integration platform - Travis CI  
  f. Round #1 of Wireframes  
- e. Human Centric Design (HCD) Approach 1 - User Survey performed - 
+ e. Human Centric Design (HCD) Approach 1 - User Survey performed - [Usability Testing Surveys](https://github.com/AppliedIS/AgileBPA/wiki/Usability-Testing)  
 3. Beta  
  a. Planning for Beta release based on remaining use Cases and discovered issues
  b. Implement more advanced functionality
  c. Round #2 Wireframes
- d. HCD Approach 2 - 
+ d. HCD Approach 2 -Refined Wireframes based on Usability testing feedback and chosen Style Tiles as well -  
 4. Live
