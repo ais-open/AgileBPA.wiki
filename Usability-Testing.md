@@ -1,4 +1,4 @@
-Step 3 - Sent out User Testability Surveys:
+Sent out User Testability Surveys:
 
 Desktop:  https://goo.gl/forms/FCg6juVSWx (Responses - https://goo.gl/85Vu6o)
 
