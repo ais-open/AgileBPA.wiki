@@ -1,4 +1,4 @@
-Step 1 - Iterate on Round #1 Wirframes (Desktop & Mobile)
+Step 1 - Iterate on Round #1 Wireframes (Desktop & Mobile)
 
 Desktop Wireframes
 
