@@ -1,4 +1,4 @@
-In order to provide a true Human Centric Design there are principles and practices that you must adhere to, where Design, Usability, Responsiveness, Fluidity and Intuitive navigation all come into play.
+In order to provide a true Human Centric Design there are principles and practices that you must adhere to, where Design, Usability, Responsiveness, Fluidity and Intuitive navigation all come into play.  In order to prototype in a timely and effective fashion, we have chosen the Gov.UK approach to Digital Service Delivery - [Service Delivery Phases](https://www.gov.uk/service-manual/phases).  This approach breaks down the delivery of the service into 5 phases, Discover, Alpha, Beta, Live and Retirement.  We will be using the first 4 in our delivery approach.
 
 1. Discover  
  a. Understand criteria and parameters around prototype (See RFQ documentation- Attachment D and body of document)  
