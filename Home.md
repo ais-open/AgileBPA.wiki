@@ -2,6 +2,6 @@
 
 ## Contents  
 [Approach](/AppliedIS/AgileBPA/wiki/Approach)  
-[Round #1 Usability Test](/AppliedIS/AgileBPA/wiki/Usability-Testing---Round-%231)  
-[Round #2 Usability Test](/AppliedIS/AgileBPA/wiki/Usability-Testing-Round-%232)  
-[Round #3 Usability Test](/AppliedIS/AgileBPA/wiki/Usability-Testing-Round-%233)
+[Wireframes Round #1](/AppliedIS/AgileBPA/wiki/Wireframes--Round-%231)  
+[Wireframes Round #2](/AppliedIS/AgileBPA/wiki/Wireframes-Round-%232)  
+[Wireframes Round #3](/AppliedIS/AgileBPA/wiki/Wireframes-Round-%233)
