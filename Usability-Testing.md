@@ -1,6 +1,6 @@
 Sent out User Testability Surveys:
 
-Desktop:  https://goo.gl/forms/FCg6juVSWx (Responses - https://goo.gl/85Vu6o)
+Desktop:  https://goo.gl/forms/FCg6juVSWx (Responses - https://goo.gl/u48GRT)
 
 Mobile:  https://goo.gl/forms/CK2rz8FBaf (Responses - https://goo.gl/FlxJqc)
 
