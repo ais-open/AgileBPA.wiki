@@ -5,7 +5,7 @@ In order to provide a true Human Centric Design there are principles and practic
  b. Brainstorm on prototype ideas, use [trello board](https://trello.com/b/0PNEKo3f/18f-bpa-ideas) to crowdsource and then narrow down to final choice(s)  
  c. Stand up Source Control in Github  
  d. Define Goal of application and high level use Cases for Alpha Release  
- e. Setup Github issues as Backlog for work items, define items in broad use case manner - "As a <blank>, I would like to <blank>"  
+ e. Setup Github issues as Backlog for work items, define items in broad use case manner - "As a '<blank>', I would like to <blank>"  
 2. Alpha  
  a. Planning for Alpha release based on Goal and use Cases  
  b. Implement application scaffolding for User Interface - AngularJs, BootStrap,   
