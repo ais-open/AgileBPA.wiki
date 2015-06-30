@@ -14,7 +14,10 @@
 [Wireframes Round #3](/AppliedIS/AgileBPA/wiki/Wireframes-Round-%233)  
 
 3. Usability Test Survey  
-[Usability Testing Survey Form](https://github.com/AppliedIS/AgileBPA/wiki/Usability-Testing)  
+[Usability Testing Survey Form](https://github.com/AppliedIS/AgileBPA/wiki/Usability-Testing) 
+
+### Style Tiles  
+[Style Tiles](https://github.com/AppliedIS/AgileBPA/wiki/Style-Tiles)   
 
 ### Research Spikes  
 [Research Spike - Adverse Events API queries]  
