@@ -21,5 +21,7 @@
 
 ### Research Spikes  
 [Research Spike - Adverse Events API queries](https://github.com/AppliedIS/AgileBPA/wiki/Research-Spike---Show-Adverse-Drug-events)  
-[Research Spike - Drug Interactions from Label API]  
+[Research Spike - Drug Interactions from Label API](https://github.com/AppliedIS/AgileBPA/wiki/Research-Spike---Show-Drug-Interactions-from-Labeling)  
+
+
 
