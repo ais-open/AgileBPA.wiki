@@ -20,6 +20,6 @@
 [Style Tiles](https://github.com/AppliedIS/AgileBPA/wiki/Style-Tiles)   
 
 ### Research Spikes  
-[Research Spike - Adverse Events API queries]  
+[Research Spike - Adverse Events API queries](https://github.com/AppliedIS/AgileBPA/wiki/Research-Spike---Show-Adverse-Drug-events)  
 [Research Spike - Drug Interactions from Label API]  
 
