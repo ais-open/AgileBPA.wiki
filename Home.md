@@ -1,7 +1,7 @@
 # Welcome to the My Medicine Cabinet Wiki!
 
 ## Contents  
-[Approach](/AppliedIS/AgileBPA/wiki/Approach) 
+### [Approach](/AppliedIS/AgileBPA/wiki/Approach) 
 
 ### 3 Human Centric Design Approaches
 
@@ -16,8 +16,7 @@
 3. Usability Test Survey  
 [Usability Testing Survey Form](https://github.com/AppliedIS/AgileBPA/wiki/Usability-Testing) 
 
-### Style Tiles  
-[Style Tiles](https://github.com/AppliedIS/AgileBPA/wiki/Style-Tiles)   
+### [Style Tiles](https://github.com/AppliedIS/AgileBPA/wiki/Style-Tiles)   
 
 ### Research Spikes  
 [Research Spike - Adverse Events API queries](https://github.com/AppliedIS/AgileBPA/wiki/Research-Spike---Show-Adverse-Drug-events)  
